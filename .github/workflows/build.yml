@@ -56,6 +56,10 @@ jobs:
         MAKE: make -j4
       run: |
         bundle config set path vendor/bundle
+        # rb-gsl's old-style declarations require pre-C23 semantics.
+        # Include stdbool.h for Ruby headers when compiling in older C modes.
+        bundle config set --local build.gsl '--with-cflags=-std=gnu17 --with-cppflags=-includestdbool.h'
+        bundle config set --local build.liquid-c '--with-cppflags=-includestdbool.h'
         bundle install --jobs=4 --retry=3
         bundle clean
 
