@@ -58,6 +58,9 @@ friends:
     github: Harry-Chen
     link: https://harrychen.xyz/
     comment: from Tshinghua University
+  - name: Hanako
+    github: hanako
+    link: https://hanako.me/
 
 net_friends:
   - name: ArtOfCode
