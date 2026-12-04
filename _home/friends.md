@@ -59,7 +59,7 @@ friends:
     link: https://harrychen.xyz/
     comment: from Tshinghua University
   - name: Hanako
-    github: hanako
+    github: hanakokoizumi
     link: https://hanako.me/
 
 net_friends:
