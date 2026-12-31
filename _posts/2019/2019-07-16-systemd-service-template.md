@@ -82,7 +82,7 @@ As you can guess, the instance name `%i` is substituted at the time the file is 
 
 And here's the topic: For each additional `frpc` instance, the only thing to do is to place its config file under `/etc/frpc/something.ini`, and the new instance can be launched at `frpc@something`.
 
-For a complete list of instance specifiers, [here][2]'s a good reference. Time to get yourself some work to cleanup your messy Systemd services :)
+For a complete list of instance specifiers, [here][2]'s a good reference. Time to get yourself some work to clean up your messy Systemd services :)
 
 [^1]: It's official name is "instance specifier", which IMO is less intuitive.
 

@@ -16,7 +16,7 @@ Fortunately, PowerPoint offers this functionality with the "Save as PDF" option,
 How painful!
 
 That's apparently not an amateur programmer's flavor, so I decided to automate this process. I can write a script that will do all the repeated job for me.
-Luckily, I wrote [another script][1] that converts `.ppt` to `.pptx` in batch. It's a good news that I can take this script directly, make minimal modification and put it into use.
+Luckily, I wrote [another script][1] that converts `.ppt` to `.pptx` in batch. It's good news that I can take this script directly, make minimal modification and put it into use.
 
 So it begins. First I need to know how to save slideshow as PDF with VBA.
 Going Googling, [this][2] is the first result that comes to me.

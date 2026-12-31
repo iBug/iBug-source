@@ -19,7 +19,7 @@ The initial disk layout on our server is like this:
 
 ![Initial disk layout](/image/proxmox-raid1/initial-fdisk.png)
 
-The system is booted with UEFI, so the first partition can be safely ignored. The second partition is the ESP and contains no critical data, as it can be rebuilt when needed. The only thing left for backup is the rootfs since we haven't made use of the `data` volume. A good news is that the rootfs only has less then 3.5 GB of content (we have separate storages for the system and our virtual machines), so backing up is as easy as allocating a 4 GB volume on our data storage and copying the whole rootfs over with [Rsync](https://www.samba.org/rsync/):
+The system is booted with UEFI, so the first partition can be safely ignored. The second partition is the ESP and contains no critical data, as it can be rebuilt when needed. The only thing left for backup is the rootfs since we haven't made use of the `data` volume. The good news is that the rootfs only has less than 3.5 GB of content (we have separate storages for the system and our virtual machines), so backing up is as easy as allocating a 4 GB volume on our data storage and copying the whole rootfs over with [Rsync](https://www.samba.org/rsync/):
 
 ```shell
 rsync -aHAXx / /mnt/backup/
@@ -142,7 +142,7 @@ lvextend -l +100%FREE pve/data
 
 ## Fixing up GRUB {#fix-grub}
 
-To ensure the system can boot up normally, GRUB should be updated. This needs to be done in chroot inside the original system environment. A bunch of mounts must be setup for GRUB reinstallation to work.
+To ensure the system can boot up normally, GRUB should be updated. This needs to be done in chroot inside the original system environment. A bunch of mounts must be set up for GRUB reinstallation to work.
 
 ```shell
 mount /dev/pve/root /srv

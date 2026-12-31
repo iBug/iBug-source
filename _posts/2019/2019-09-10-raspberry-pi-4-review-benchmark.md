@@ -204,7 +204,7 @@ siege -c 25 -r 400 [host]
 
 ![Siege NGINX result chart](/image/rpi4/chart/nginx.png)
 
-With the increase in both CPU performance and network speed, the new Pi 4 runs almost twice as efficient as the Pi 3 B+. Surely a good news for the websiters.
+With the increase in both CPU performance and network speed, the new Pi 4 runs almost twice as efficiently as the Pi 3 B+. Surely good news for website owners.
 
 ### 7. Application performance
 
