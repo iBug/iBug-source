@@ -9,7 +9,7 @@ redirect_from: /p/49
 
 Recently I bought a mini PC looking forward to setting up a home router. It started quite well except the specs were higher than I anticipated. 8 GB RAM plus 128 GB eMMC - too much waste for "just a router", so I figured I'd get some virtual machines to improve its utilization. Choosing the virtualization platform isn't hard - I'm most familiar with Proxmox VE.
 
-The offcial ISO installer is pretty straightforward, until the last step:
+The official ISO installer is pretty straightforward, until the last step:
 
 ```text
 Unable to get device for partition 1 on device /dev/mmcblk0

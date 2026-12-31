@@ -74,7 +74,7 @@ The next task would be a bit boring, to keep on continuing the debugger while ke
 
 ![continue execution](/image/wp-anti-deblocker/continue-execution.png)
 
-The same innocent script, along with jQuery, showed up around 20 times, before the first suspicious script poped up:
+The same innocent script, along with jQuery, showed up around 20 times, before the first suspicious script popped up:
 
 ![first suspicious script](/image/wp-anti-deblocker/first-suspicious-script.png)
 

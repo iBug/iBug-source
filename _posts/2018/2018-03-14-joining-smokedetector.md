@@ -15,7 +15,7 @@ The whole [SmokeDetector] project is written in Python 3, and is currently the #
 
 I started from reading the part of the code that I can understand, and making trivial changes like changing the content of string literals, as I usually do with unfamiliar code or learning a new programming language. [My first pull request][1st] that actually changed some functionality was a straightforward bug fix: In the reason *mostly dots in {}*, it used to attempt to strip `<code>` blocks after stripping all HTML tags, when there was no code blocks to strip anymore. This way, a lot of dots inside code blocks that should had been stripped were wrongly left intact, and ended up counting towards "total number of dots". A lot of false positives were generated because of that, since in some code blocks, the density of dots was particularly high.
 
-It wasn't hard to copy that function down and tweaking around with it in a local environment. I only added a few print statements before I noticed the logical error and made patches acccordingly. Then I submitted it as a pull request and luckily, it didn't take long before a maintainer reviewed my patch and merged it.
+It wasn't hard to copy that function down and tweaking around with it in a local environment. I only added a few print statements before I noticed the logical error and made patches accordingly. Then I submitted it as a pull request and luckily, it didn't take long before a maintainer reviewed my patch and merged it.
 
 # Going ahead
 

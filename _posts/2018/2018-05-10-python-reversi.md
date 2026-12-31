@@ -20,7 +20,7 @@ The game implements the following functionality:
 - Graphical User Interface (GUI), using PyQt5
 - Built-in AI implemented as a heuristic searching (and evaluation) algorithm
 
-The core functionality of the game is pretty simple, and should be easy for anyone familiar with the Reverso game. The code is in [`reversi.py`](https://github.com/iBug/PyReversi/blob/master/reversi.py).
+The core functionality of the game is pretty simple, and should be easy for anyone familiar with the Reversi game. The code is in [`reversi.py`](https://github.com/iBug/PyReversi/blob/master/reversi.py).
 
 It's the GUI and the AI part that differentiates implementations of the Reversi game. Since GUI isn't very hard to create with Qt, I'll focus on the AI algorithm here.
 

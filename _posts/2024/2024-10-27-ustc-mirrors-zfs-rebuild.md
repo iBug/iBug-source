@@ -220,7 +220,7 @@ The hit rate of ZFS ARC is also quite satisfying:
   alt="ZFS ARC hit rate of two servers"
   caption="ZFS ARC hit rate of two servers" %}
 
-The stablized I/O load is even lower after both servers were rebuilt.
+The stabilized I/O load is even lower after both servers were rebuilt.
 
 {% include figure
   image_path="https://image.ibugone.com/grafana/mirrors2-4-disk-io-after-rebuild.png"

@@ -55,7 +55,7 @@ Even though disk writes can be avoided on read-only workloads, TLB shootdowns ar
 
 ### Transactional safety
 
-One important feature that DBMS provides is transactional safety, which is commonly referred to as [the *ACID* properties][acid]. Using MMAP on database files poses a threat to theses properties, as OS can transparently flush dirty pages to disk at any time, which the DBMS is has no control over.
+One important feature that DBMS provides is transactional safety, which is commonly referred to as [the *ACID* properties][acid]. Using MMAP on database files poses a threat to these properties, as OS can transparently flush dirty pages to disk at any time, which the DBMS is has no control over.
 
 To work around this problem, the paper summarizes three kinds of approaches:
 

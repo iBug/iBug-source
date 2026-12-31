@@ -251,7 +251,7 @@ layout: true
 --
 - SSH unified login
   - Modified from [tg123/sshpiper](//github.com/tg123/sshpiper)
-  - Pubkey-based user identificaion
+  - Pubkey-based user identification
 	- Certificate-based VM access
 - Browser login: Wetty (alpha)
 

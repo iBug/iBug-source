@@ -11,7 +11,7 @@ I recently retired a few old email addresses, and am currently going in a row to
 
 ![no change option?!?](/image/nv-account/main-page.png)
 
-My first idea was to Google for solutions, and the first few results were on the GeForce forum saying you need to contact supprt. I did so, and ended up being told that emails can only be changed once per account, and there's no more option to change it once more. What a terrible UX design!
+My first idea was to Google for solutions, and the first few results were on the GeForce forum saying you need to contact support. I did so, and ended up being told that emails can only be changed once per account, and there's no more option to change it once more. What a terrible UX design!
 
 I decided to give it a try to work around this. I first created another account and checked where the \[Change Email\] was located. Not any hard.
 

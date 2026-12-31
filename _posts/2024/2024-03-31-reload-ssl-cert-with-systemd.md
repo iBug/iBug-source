@@ -13,7 +13,7 @@ All my recent setups have been using acme.sh, so I figured that this was a perfe
 
 Getting acme.sh to issue a new certificate for my updated domain list is easy enough and out of scope for this article.
 But when it comes to reloading the certificate for services using it, I have to think twice.
-Back in the days when Nginx was the sole consumer of the certificate, I directly referenced the certificate files in `/etc/letsencrypt/live/` from Nginx config, and somehow slappped a `systemctl reload nginx` into crontab to handle the reload.
+Back in the days when Nginx was the sole consumer of the certificate, I directly referenced the certificate files in `/etc/letsencrypt/live/` from Nginx config, and somehow slapped a `systemctl reload nginx` into crontab to handle the reload.
 Now that there are multiple services using the certificate, I no longer consider it a good idea to reload all the services in a crontab.
 There has to be a better way.
 

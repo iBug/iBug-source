@@ -4,7 +4,7 @@ tags: linux server
 redirect_from: /p/52
 ---
 
-An LVM volume group (VG) on our Proxmox VE cluster has failed to create new logical volumes, reporting that its metadata was full. At first this appears to be easy, “fine I’ll just add more space for metadata”, but it quickly revealed to be an versity to struggle through.
+An LVM volume group (VG) on our Proxmox VE cluster has failed to create new logical volumes, reporting that its metadata was full. At first this appears to be easy, “fine I’ll just add more space for metadata”, but it quickly turned into a struggle.
 
 ```console
 root@iBug-Server:~# lvcreate -L 4M -n test-1721 test
@@ -28,7 +28,7 @@ root@iBug-Server:~# vgdisplay -C -o name,mda_size,mda_free
   test  1020.00k        0
 ```
 
-The metadata area (whence `mda`) is where LVM stores volume information. The trouble comes from the fact that LVM MDA has multiple oddities going against intuition, which adds to the complexity of findin a solution.
+The metadata area (whence `mda`) is where LVM stores volume information. The trouble comes from the fact that LVM MDA has multiple oddities going against intuition, which adds to the complexity of finding a solution.
 
 ### 1. “Metadata” is an ambiguous term
 

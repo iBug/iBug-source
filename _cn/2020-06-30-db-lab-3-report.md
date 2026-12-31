@@ -1289,7 +1289,7 @@ end
 - 定义页面标题格式为 *页面名称 - 网站名称*
 - 显示网站图标（即 favicon）
 - 生成 [CSRF](https://en.wikipedia.org/wiki/Cross-site_request_forgery) 与 [CSP](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Security-Policy) 标签
-- 从 [jsDelivr CDN](https://www.jsdelivr.com/) 载入 [Boostrap 4](https://getbootstrap.com/docs/4.5/getting-started/introduction/) 样式表以及 [Font Awesome 5](https://fontawesome.com/) 图标样式表
+- 从 [jsDelivr CDN](https://www.jsdelivr.com/) 载入 [Bootstrap 4](https://getbootstrap.com/docs/4.5/getting-started/introduction/) 样式表以及 [Font Awesome 5](https://fontawesome.com/) 图标样式表
 - 载入一些自定义的样式表，详细信息在 3.4 节介绍
 - 为额外的头部信息提供插入位置，该功能在其他模板中并没有用到
 

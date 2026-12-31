@@ -40,7 +40,7 @@ To sign a host key with your CA, copy its **public** part (like `ssh_host_rsa_ke
 ssh-keygen -s <ca private key> -I <signature name> -h <host key>
 ```
 
-You'll find a file named `ssh_host_rsa_key-cert.pub` in your current directory, which you should copy back to the server. Because sshd(8) doesn't look for host certificates by default, you shold edit `/etc/ssh/sshd_config` to instruct it to do so. Add this line to the file to let it work:
+You'll find a file named `ssh_host_rsa_key-cert.pub` in your current directory, which you should copy back to the server. Because sshd(8) doesn't look for host certificates by default, you should edit `/etc/ssh/sshd_config` to instruct it to do so. Add this line to the file to let it work:
 
 ```text
 HostCertificate /etc/ssh/ssh_host_rsa_key-cert.pub
@@ -146,7 +146,7 @@ For personal uses, it's perfectly fine to use one CA for both hosts and users, b
 
 OpenSSH is a complicated and powerful SSH ecosystem. There are far more available options than those described in this article. For example, certificates can have a "validity period", and the commands can also be limited (instead of granting a full shell).
 
-For more detailed and authoritative information about thses configuration, [the man page for `sshd_config`](https://linux.die.net/man/5/sshd_config) is always a good point to look at.
+For more detailed and authoritative information about this configuration, [the man page for `sshd_config`](https://linux.die.net/man/5/sshd_config) is always a good point to look at.
 
 
   [ca]: https://en.wikipedia.org/wiki/Certificate_authority

@@ -34,7 +34,7 @@ Is there a better way to allow every users install and manage their own Homebrew
 
 ## The idea {#idea}
 
-To make things easier, I'll focus on Homebew on Linux as I work exclusively with Linux.
+To make things easier, I'll focus on Homebrew on Linux as I work exclusively with Linux.
 
 Since there's only one default prefix at `/home/linuxbrew/.linuxbrew` and its content is all stored with owner and group being the user who installed it, what if Homebrew can be installed in the user's home directory and visible from the default prefix?
 

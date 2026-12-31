@@ -91,7 +91,7 @@ If I replace `linux-image-amd64` with `linux-image-cloud-amd64`, I can free up s
 
 ![Debian DF](/image/linux/ipxe/debian-df.png)
 
-That's it. With just some small efforts, this is now an afforable, high-spec Linux VPS.
+That's it. With just some small efforts, this is now an affordable, high-spec Linux VPS.
 
 While the VPS control panel would never offer Linux templates should anything go wrong, it's always possible to boot from iPXE again for a "rescue environment".
 

@@ -8,7 +8,7 @@ header:
   overlay_image: /image/header/sunshine-1.jpg
 ---
 
-The [24 game][wp] is a classic math game where players try to arrange 4 integers into 24 using basic arithmetics (addition, subtraction, multiplication and division). Thanks to its popularity, it’s now also a common intermediate-level programming practice.
+The [24 game][wp] is a classic math game where players try to arrange 4 integers into 24 using basic arithmetic (addition, subtraction, multiplication and division). Thanks to its popularity, it’s now also a common intermediate-level programming practice.
 
 Getting a program that determines whether a set of 4 numbers is solvable is easy, as there are only as many possible combinations as 4 numbers can form. Even a simple brute-force search won't take long to determine the solution. So I will go through the search algorithm and see how much improvement can be made.
 
@@ -125,7 +125,7 @@ func JoinExpression(e1, e2 *Expression, op rune) *Expression {
 }
 ```
 
-Since plain numbers never need parantheses, their “operator” is assigned to a single dot (or any character not used in the code).
+Since plain numbers never need parentheses, their “operator” is assigned to a single dot (or any character not used in the code).
 
 At this point, all that’s missing for a complete program is a `main()` function. To add a little bit of flexibility of changing the target value, I used Go’s standard library `flag` for parsing command-line arguments, though only a single option is needed now.
 
@@ -582,7 +582,7 @@ void AdditiveGroup::normalize() override {
 }
 ```
 
-### Substracting zeros and dividing by ones {#identity-elements}
+### Subtracting zeros and dividing by ones {#identity-elements}
 
 Zero is the [identity element](https://en.wikipedia.org/wiki/Identity_element) of addition, and one is that of multiplication. This means `a+0=a-0=a` and `a*1=a/1=a`. We can normalize `-0` into `+0` and `/1` into `*1`. This one’s even easier since it only moves elements from the negative list to the positive list.
 

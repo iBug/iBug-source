@@ -54,7 +54,7 @@ Swap the CD/DVD drive image for the newly created archiso and boot it up:
 
 ![CD/DVD image selection](/image/linux/monster/install-archiso.png)
 
-With the proper Linux kernel equipped, I can now mount the NTFS partition create by Windows installer. It seems NTFS is sophisticated enough to even allow Unix filesystem attibutes, like file modes (permissions) and ownership, as well as "special file types" like symbolic links and named sockets (Unix domain sockets). This may hint that bootstrapping a Linux system should not be too problematic.
+With the proper Linux kernel equipped, I can now mount the NTFS partition created by Windows installer. It seems NTFS is sophisticated enough to even allow Unix filesystem attributes, like file modes (permissions) and ownership, as well as "special file types" like symbolic links and named sockets (Unix domain sockets). This may hint that bootstrapping a Linux system should not be too problematic.
 
 ```shell
 fdisk -l /dev/sda  # confirm partition layout

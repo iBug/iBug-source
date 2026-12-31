@@ -38,7 +38,7 @@ gcc -c -o pager-config config.o ...
 ```
 
 And that's when problems *se lèvent*. As you may have probably noticed, the last two commands have a wrong command argument `-c`, and the third-to-last command has a typo.
-These kinds of small mostakes are very likely to happen during busily scrolling over command histories and changing the arguments, which is essentially repetitive work that's not for human.
+These kinds of small mistakes are very likely to happen during busily scrolling over command histories and changing the arguments, which is essentially repetitive work that's not for human.
 
 As demonstrated above, manually typing the build commands might be feasible with projects with only one or two files, but you'll soon get tired typing them over and over again and start making mistakes if there are more files to be compiled and linked.
 

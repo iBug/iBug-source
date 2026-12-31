@@ -257,7 +257,7 @@ By default,
 - The "admin" user (using `-D cn=admin,dc=... -W`) can modify the "database", where users, groups etc. are stored.
 - The local root user can modify server settings. Namely, anything under the tree `cn=config`. Note that Distinguished Name (DN) resolves from right to left, like domain names.
 
-For me, I found it a hinderance that the root user cannot edit the database directly, so I added some permissions to make this happen.
+For me, I found it a hindrance that the root user cannot edit the database directly, so I added some permissions to make this happen.
 
 As you may have noticed, we used the same LDIF format to change TLS settings, except for the server port. In fact, the whole `cn=config` tree is another LDAP database, just like the `mysql` database in MySQL. And this "config" database also has its metadata under `cn=config`.
 

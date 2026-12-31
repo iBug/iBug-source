@@ -155,14 +155,14 @@ The failure to start `pppd` resulted in complete unavailability of the network s
 
 I recalled that with OpenWRT this wasn't the case, as the PPPoE interface being down would not impact any other interfaces.
 So I ended up removing all dependencies on `pppd@.service`, making it an ordinary system service that's only `WantedBy=multi-user.target`.
-Considering that pppd will call `networkctl reconfigure` when it establishes the `ppp0` interface, the removal of systemd dependences shouldn't have any consequences.
+Considering that pppd will call `networkctl reconfigure` when it establishes the `ppp0` interface, the removal of systemd dependencies shouldn't have any consequences.
 
 ## Sum up
 
 - Use systemd to start `pppd` as a system service.
   - No need to bother with ordering.
 - Add `KeepConfiguration=yes` to `ppp0.network`.
-- Use a custom script in `ip-up.d` to invoake systemd-networkd to reconfigure after it's up.
+- Use a custom script in `ip-up.d` to invoke systemd-networkd to reconfigure after it's up.
 - For IPv6 PD, use both:
 
   ```ini

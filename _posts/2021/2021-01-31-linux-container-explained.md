@@ -16,7 +16,7 @@ header:
       url: https://osh-2020.github.io/lab-4/
 ---
 
-Since years ago, containers have been a hot topic everywhere. There are many container softwares like [Docker][docker], [Linux Containers][lxc] and [Singularity][singularity]. It's hard to say one *understand* what containers are without diving into all the gory details of them, so I decided to go on this exploration myself.
+Since years ago, containers have been a hot topic everywhere. There are many container tools like [Docker][docker], [Linux Containers][lxc] and [Singularity][singularity]. It's hard to say one *understands* what containers are without diving into all the gory details of them, so I decided to go on this exploration myself.
 
   [docker]: https://www.docker.com/
   [lxc]: https://linuxcontainers.org/
@@ -61,7 +61,7 @@ systemd-id128 new > /path/to/your/rootfs/etc/machine-id
 
 ### Playing with chroot {#chroot}
 
-[chroot][chroot] is an old way to limit the directory tree a process (and its subprocesses) can see to a specific subtree. Under normal circumstances, processes cannot see anything outsite the chroot'd directory. This is called a *chroot jail*. Understanding the concepts of chroot is an important first step to understanding containers, though a typical container does *not* use chroot (more on this below).
+[chroot][chroot] is an old way to limit the directory tree a process (and its subprocesses) can see to a specific subtree. Under normal circumstances, processes cannot see anything outside the chroot'd directory. This is called a *chroot jail*. Understanding the concepts of chroot is an important first step to understanding containers, though a typical container does *not* use chroot (more on this below).
 
 Using chroot is very easy:
 
@@ -84,7 +84,7 @@ echo $$
 
 ### Playing with systemd-nspawn {#systemd-nspawn}
 
-As you can see, chroot lacks too many security constaints. [Systemd-nspawn][nspawn], on the other hand, is a *complete* container implementation and is thus secure against random programs.
+As you can see, chroot lacks too many security constraints. [Systemd-nspawn][nspawn], on the other hand, is a *complete* container implementation and is thus secure against random programs.
 
 Using systemd-nspawn is equally easy:
 
@@ -159,7 +159,7 @@ As of Linux kernel 5.6 released in April 2020, there are 8 kinds of namespaces p
 - **IPC namespace** isolates traditional System V-style IPC methods. First appeared in 2006, Linux 2.6.19.
 - **PID namespace** provides a separate set of process IDs so that a process may look different inside. This is important for certain programs to function properly, most notably the init process, which must be PID 1. First appeared in 2008, Linux 2.6.24.
 - **Networking namespace** provides a full set of network stack. Suitable for creating isolated network environments for containers. First appeared in 2009, Linux 2.6.29.
-- **User namespace** allows mapping UIDs / GIDs from containers to hosts, so that unpriviledged users can perform certain tasks that normally require the superuser privilege, without actually elevating themselves or posing risks to the host. First appeared in 2013, Linux 3.8.
+- **User namespace** allows mapping UIDs / GIDs from containers to hosts, so that unprivileged users can perform certain tasks that normally require the superuser privilege, without actually elevating themselves or posing risks to the host. First appeared in 2013, Linux 3.8.
 - **Cgroup namespace** provides isolated cgroup hierarchies so containers can safely utilize cgroup functionalities without affecting the host. First appeared in 2016, Linux 4.6.
 - **Time namespace** allows different processes to "see" different system times. First appeared in 2020, Linux 5.6.
 
@@ -597,7 +597,7 @@ Everything looks similar to what we've just done, but there's one different thin
 
 Recalling [we skipped the last parameter of `mount`](#mount-data-parameter), now it's time to pick it back up. Fortunately, it isn't too complicated. For our use case, we can just pass the string `"pids"` to that parameter, and we swap the string for another to mount another cgroup controller. You can read the man page for [`cgroups(7)`][cgroups.7] about this, look for *Mounting v1 controllers*.
 
-To mimic the monut points on our host system, we additionally mount a tmpfs at `/sys/fs/cgroup`, and remount this mountpoint as read-only after adding the controllers. The final result looks like this:
+To mimic the mount points on our host system, we additionally mount a tmpfs at `/sys/fs/cgroup`, and remount this mountpoint as read-only after adding the controllers. The final result looks like this:
 
 ```c
 void mount_cgroup(void) {
@@ -688,7 +688,7 @@ Now here, at this point, we've gone through all technologies required for a func
 
 There are two namespaces we've skipped in the beginning (three if you count `CLONE_NEWTIME`). They are slightly more complicated to set up and isn't necessary for a container, as Docker doesn't use User Namespaces and systemd-nspawn doesn't use Network Namespaces by default.
 
-There are also more to consider if you want multiple containers to run simultaneously. One notable thing is that each should have a separete cgroup subtree. Avoiding mount point conflict in race conditions is another thing to take into account.
+There are also more to consider if you want multiple containers to run simultaneously. One notable thing is that each should have a separate cgroup subtree. Avoiding mount point conflict in race conditions is another thing to take into account.
 
 Should you want a ready-to-use example to play with, here's the complete code that I wrote, with some bells and whistles added: [<i class="fab fa-github"></i> iBug/iSpawn](https://github.com/iBug/iSpawn). Keep in mind that it's wrote for Ubuntu 18.04 and things could have been changed drastically, so it may not work in your system.
 

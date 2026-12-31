@@ -32,7 +32,7 @@ WantedBy=multi-user.target
 
 Now I want to add another `frpc` instance with an alternate configuration, I could just copy the above file, modify the `ExecStart` line, and save it as another file.
 
-However, that's undoubtably a suboptimal solution, especially given that Systemd service files can use "template variables"[^1]. Having too many *otherwise* identical service configuration files is particularly prone to making a mess. With "template variables", you can simplify all this job into one single file
+However, that's undoubtedly a suboptimal solution, especially given that Systemd service files can use "template variables"[^1]. Having too many *otherwise* identical service configuration files is particularly prone to making a mess. With "template variables", you can simplify all this job into one single file
 
 ## Using Systemd service instance variables
 

@@ -13,7 +13,7 @@ Last year (maybe September? I don't remember now) I switched my primary browser 
 
 ### Same Chromium kernel
 
-The moment Microsoft Edge went attractive was when I learned that [**it started to be based on Chromium**][1], so that web pages will behave identially as if they were on Google Chrome or the Chromium browser. This is particularly important as I often engineer for Chrome when developing front-end applications.
+The moment Microsoft Edge went attractive was when I learned that [**it started to be based on Chromium**][1], so that web pages will behave identically as if they were on Google Chrome or the Chromium browser. This is particularly important as I often engineer for Chrome when developing front-end applications.
 
   [1]: https://www.browserstack.com/blog/chromium-based-edge/
 
@@ -44,11 +44,11 @@ One extra bonus point for mainland China users: Browser data sync for Microsoft 
 
 ### Better PDF reader
 
-As with the old EdgeHTML version, the built-in PDF reader of Microsoft Edge outperforms that of all other browsers. Given its good performance and lower power consumption, it's my PDF reader of choice on a business laptop that focuses on battery-run duration, so that I don't need Adobe Acrobat for all its fancy features and battery hogging. Microsoft Edge provides all the basic functionalities I need on-the-go, like bookmarks nagivation and pen drawing.
+As with the old EdgeHTML version, the built-in PDF reader of Microsoft Edge outperforms that of all other browsers. Given its good performance and lower power consumption, it's my PDF reader of choice on a business laptop that focuses on battery-run duration, so that I don't need Adobe Acrobat for all its fancy features and battery hogging. Microsoft Edge provides all the basic functionalities I need on-the-go, like bookmarks navigation and pen drawing.
 
 ### Better performance
 
-Microsoft Edge, as promised, eats around 20% to 30% less memory than Google Chrome under the same load. This may not be a problem for beefy workstations with a lot of memory, but it surely plays a role in common househeld desktops and laptops. At a minimum, even if you don't need to keep more tabs at the same time, the extra memory allows you to run other applications, or simply gives the computer a breath.
+Microsoft Edge, as promised, eats around 20% to 30% less memory than Google Chrome under the same load. This may not be a problem for beefy workstations with a lot of memory, but it surely plays a role in common household desktops and laptops. At a minimum, even if you don't need to keep more tabs at the same time, the extra memory allows you to run other applications, or simply gives the computer a breath.
 
 ## Disadvantages
 
@@ -60,7 +60,7 @@ The first thing it should fix is loading favicons for Favorites website. **It do
 
 ![image](/image/microsoft-edge/missing-favicons.png)
 
-I really appreciate these blank icons. Thank you for reminding me of the 90's nostagia of the web's simplicity, Microsoft.
+I really appreciate these blank icons. Thank you for reminding me of the 90's nostalgia of the web's simplicity, Microsoft.
 
 ### "New Tab" page search locked to Bing
 

@@ -64,7 +64,7 @@ Notes on the above commands:
 
 - Rsync is better than `cp` if you need to perform a non-trivial copy operation. (The original blog uses `cp`.)
 - Using `fstab` guarantees any mounts are consistent and persistent across reboots.
-- Why `systemctl daemon-reload` after edting `fstab`? Because [systemd is sometimes too smart][systemd-umount] (I got bitten by this once).
+- Why `systemctl daemon-reload` after editing `fstab`? Because [systemd is sometimes too smart][systemd-umount] (I got bitten by this once).
 
   [systemd-umount]: https://unix.stackexchange.com/q/474743/211239
 
