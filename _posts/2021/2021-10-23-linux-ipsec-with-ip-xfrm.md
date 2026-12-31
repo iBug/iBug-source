@@ -177,7 +177,7 @@ The curious may now ask: Where are the decryption policies?
 
 The answer is: The Security Associations! (Surprise!)
 
-Incoming IPsec packets (ESP, AH etc.) that match a SA will *always* be decrypted, regardless of configured SPs (so SA is analogous to the firewall `PREROUTING` chain). **However**, if the decrypted packet (or plain traffic) does not match a valid SP, it's silently dropped and no further processing in the Linux network stack is done.
+Incoming IPsec packets (ESP, AH etc.) that match an SA will *always* be decrypted, regardless of configured SPs (so SA is analogous to the firewall `PREROUTING` chain). **However**, if the decrypted packet (or plain traffic) does not match a valid SP, it's silently dropped and no further processing in the Linux network stack is done.
 
 I got trapped in this part for an hour in my initial experiments because it's just too intuitive to misunderstand how `dir` works. And that's why I'm taking a special note on this.
 
@@ -185,7 +185,7 @@ I got trapped in this part for an hour in my initial experiments because it's ju
 
 Because I want to enable the Clients to connect to each other via the Servers, I configure **an output policy and a forwarding policy** on both Servers (with the opposite directions, of course).
 
-I add the Security Associations on Server A with the following commands. Note that it's often better to generate the keys randomly than using a easily guessable value.
+I add the Security Associations on Server A with the following commands. Note that it's often better to generate the keys randomly than using an easily guessable value.
 
 ```shell
 SPI=0x69427567

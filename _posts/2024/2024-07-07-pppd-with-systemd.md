@@ -148,7 +148,7 @@ systemd-networkd[528]: enp2s0: DHCP-PD address 2001:db8:0:a01:2a0:c9ff:feee:c4c/
 
 ## Update: Stuck booting {#update-1}
 
-A few days after this blog post, my local ISP ran into an outage that rendered the PPPoE connection unoperational.
+A few days after this blog post, my local ISP ran into an outage that rendered the PPPoE connection inoperable.
 When I couldn't identify the issue initially, I tried rebooting the router and it never came back up again.
 I plugged in a monitor and a keyboard, only to find systemd repeatedly trying to bring up `pppd@dsl-provider.service` when it would not succeed.
 The failure to start `pppd` resulted in complete unavailability of the network stack.

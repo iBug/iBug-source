@@ -93,7 +93,7 @@ Volume group "test" successfully extended
 
 This one isn’t hard to understand: The VG metadata must record the identifiers of all participating PVs, so adding a PV means more metadata to be stored.
 
-So before pulling this off, I had to remove a LV temporarily. I had a few laying around for testing purposes, so finding one to get rid of was not hard. After that I could repeat the `vgextend` command without a single warning.
+So before pulling this off, I had to remove an LV temporarily. I had a few lying around for testing purposes, so finding one to get rid of was not hard. After that I could repeat the `vgextend` command without a single warning.
 
 Next I exclude the original PV from storing metadata:
 

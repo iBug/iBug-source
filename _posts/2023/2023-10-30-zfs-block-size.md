@@ -57,7 +57,7 @@ $ du -sh 16k 128k1 1m1
 
 As you can see from `du`'s output above, despite containing 8 identical copies of the same 128 KiB random data, the 1 MiB file gains precisely nothing from compression, as each 128 KiB block is compressed individually. The other test of combining 8 copies of 16 KiB random data into one 128 KiB file shows positive results, as the 128 KiB file is only 21 KiB in size. Similarly, the 1 MiB file that contains 64 exact copies of the same 16 KiB chunk is exactly 8 times the size of that 128 KiB file, because the chunk data is not shared across 128 KiB boundaries.
 
-This brings up an interesting point: **It's beneficial to turn on compression even for filesystems with uncompressible data**[^cks-1]. One direct impact is on the last block of a large file, where its zero-filled bytes up to `recordsize` compress very well. Using LZ4 or ZSTD, compression should have negligible impact on any reasonably modern CPU and reasonably sized disks.
+This brings up an interesting point: **It's beneficial to turn on compression even for filesystems with incompressible data**[^cks-1]. One direct impact is on the last block of a large file, where its zero-filled bytes up to `recordsize` compress very well. Using LZ4 or ZSTD, compression should have negligible impact on any reasonably modern CPU and reasonably sized disks.
 
 There are two more noteworthy points about compression, both from [`man zfsprops.7`][zfsprops.7]:
 
@@ -161,7 +161,7 @@ test/v16k  refreservation  4.86G      local
 test/v8k   refreservation  6.53G      local
 ```
 
-Interestingly, neither of the `refreservation` sizes matches the RAID overhead as calculated in the Delphix spreadsheet[^delphix-spreadsheet], as you would expect some 6.0 GiB for the 16k-volblocksized ZVOL and some 8.0 GiB for the 8k-volblocksized one. **Let's just don't forget that the whole accounting system assumed 128 KiB blocks and scaled by that[^acct-128k].** So the actual meaning of 4.86G and 6.53G would be "the *equivalent* space if volblocksize had been 128 KiB". If we multiply both values by 1.25 (overhead for 128 KiB blocks and 5-wide RAIDZ), we get 6.08 GiB and 8.16 GiB of raw disk spaces respectively, both of which match more closely the expected values. The final minor difference is due to the different amount of metadata required for different number of blocks.
+Interestingly, neither of the `refreservation` sizes matches the RAID overhead as calculated in the Delphix spreadsheet[^delphix-spreadsheet], as you would expect some 6.0 GiB for the 16k-volblocksized ZVOL and some 8.0 GiB for the 8k-volblocksized one. **Let's just not forget that the whole accounting system assumed 128 KiB blocks and scaled by that[^acct-128k].** So the actual meaning of 4.86G and 6.53G would be "the *equivalent* space if volblocksize had been 128 KiB". If we multiply both values by 1.25 (overhead for 128 KiB blocks and 5-wide RAIDZ), we get 6.08 GiB and 8.16 GiB of raw disk spaces respectively, both of which match more closely the expected values. The final minor difference is due to the different amount of metadata required for different number of blocks.
 
 ## Thoughts
 
