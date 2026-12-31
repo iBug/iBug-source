@@ -18,7 +18,7 @@ The server hardware, and a VPS with a public IP (for forwarding)
 
 The software I use is [frp][1] (**f**ast **r**everse **p**roxy). It's written in Go and is designed specifically for port forwarding.
 
-To set up the server, grab a release. I use 0.17.0 but you can always prefer the latest release.
+To setup the server, grab a release. I use 0.17.0 but you can always prefer the latest release.
 
 ```shell
 cd

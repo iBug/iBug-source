@@ -181,7 +181,7 @@ Start with `apt install libnss-ldapd libpam-ldapd`. You'll be asked for the LDAP
 
 ![Configure libnss-ldapd](/image/linux/libnss-ldapd.png)
 
-These two packages should also pull in `nscd` (Name Service Cache Daemon) and `nslcd` (Name Service LDAP Client Daemon). The former provides a local cache for name service lookup results, while the latter provides the ability to look up items from an LDAP server.
+These two packages should also pull in `nscd` (Name Service Cache Daemon) and `nslcd` (Name Service LDAP Client Daemon). The former provides a local cache for name service lookup results, while the latter provides the ability to lookup items from an LDAP server.
 
 After configuring the packages, your `/etc/nslcd.conf` should contain two lines that look similar to that of `/etc/ldap/ldap.conf`, except that the keys are in lowercase.
 
@@ -412,7 +412,7 @@ ibug@ldap:~$
 
 LDAP is a powerful tool to manage a wide range of things, including hosts (like `/etc/hosts`) and even Sudo rules, with increasing complexity to set up. There's also Active Directory on Windows platform that shares the same concepts and is even inter-operable with LDAP.
 
-LDAP also supports plugins that enables automatic configuration of certain attributes, like "group membership", where the plugin adds a corresponding `memberOf` for users when a `member` entry is created under a group. However, this plugin doesn't work with the `posixGroup` object class and requires the conflicting `groupOfNames` object class. Fortunately, this does not affect the ability to look up groups from users, since traditionally the user-group relationship is stored one-way only in `/etc/group`, and PAM by default tries to look it up this way.
+LDAP also supports plugins that enables automatic configuration of certain attributes, like "group membership", where the plugin adds a corresponding `memberOf` for users when a `member` entry is created under a group. However, this plugin doesn't work with the `posixGroup` object class and requires the conflicting `groupOfNames` object class. Fortunately, this does not affect the ability to lookup groups from users, since traditionally the user-group relationship is stored one-way only in `/etc/group`, and PAM by default tries to look it up this way.
 
 If you need access control, OpenSSH supports [an `AllowGroup` directive][sshd_config.5] to restrict login to certain groups, which you can then remotely configure in LDAP.
 

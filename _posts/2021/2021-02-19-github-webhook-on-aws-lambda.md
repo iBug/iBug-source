@@ -162,7 +162,7 @@ Example content of the `event` object
 A few notes about the content:
 
 - `isBase64Encoded` refers to the `body` item. In the above example, the actual POST content is a single newline.
-- `body` may be absent for requests that doesn't send data, like a GET request.
+- `body` may be absent for requests that don't send data, like a GET request.
 - `headers` are all in lowercase which is in line with HTTP/2 specifications. **It could be due to me placing my custom domain behind Cloudflare.**
 
 With that in mind, we can expand the boilerplate Lambda function:

@@ -217,7 +217,7 @@ After verifying this is the intended solution, I added it as a reply to the bug 
 
 ## Conclusion
 
-Debugging Linux networking has always been a pain for its lack of proper tools and its complexity. Most of the times even reading and understanding packet captures requires immense knowledge of the protocols and all the involved components, as well as scrutinizing every single detail available. Sometimes it's even necessary to think outside the box but fortunately not today.
+Debugging Linux networking has always been a pain for its lack of proper tools and its complexity. Most of the time even reading and understanding packet captures requires immense knowledge of the protocols and all the involved components, as well as scrutinizing every single detail available. Sometimes it's even necessary to think outside the box but fortunately not today.
 
 Also worth mentioning is that it's easy to suspect the fault of another piece of software, but detailed investigation is always necessary to actually lay the blame.
 

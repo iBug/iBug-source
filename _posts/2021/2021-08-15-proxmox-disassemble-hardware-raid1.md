@@ -142,7 +142,7 @@ lvextend -l +100%FREE pve/data
 
 ## Fixing up GRUB {#fix-grub}
 
-To ensure the system can boot up normally, GRUB should be updated. This needs to be done in chroot inside the original system environment. A bunch of mounts must be set up for GRUB reinstallation to work.
+To ensure the system can boot up normally, GRUB should be updated. This needs to be done in chroot inside the original system environment. A bunch of mounts must be setup for GRUB reinstallation to work.
 
 ```shell
 mount /dev/pve/root /srv

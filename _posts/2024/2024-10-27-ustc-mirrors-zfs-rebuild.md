@@ -151,7 +151,7 @@ After relocating Rsync service to our primary server (HTTP server), we broke up 
 
 - Compression ratio: 39.5T / 37.1T (1.07x)
 
-  We'd like to point out that ZFS only provides two digits after the decimal point for compression ratio, so if you want a higher precision, you need take the raw numbers and calculate it yourself:
+  We'd like to point out that ZFS only provides two digits after the decimal point for compression ratio, so if you want a higher precision, you need to take the raw numbers and calculate it yourself:
 
   ```shell
   zfs list -po name,logicalused,used

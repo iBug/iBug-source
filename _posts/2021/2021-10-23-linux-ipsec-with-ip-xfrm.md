@@ -307,7 +307,7 @@ ip tunnel add ipip0 mode ipip local 10.55.55.1 remote 10.66.66.1 ttl 64
 ip link set ipip0 up
 ```
 
-I also need to set up routing, since I don't have IPsec policies to wrap it up for me. (Note: You can add a network address to this tunnel interface, but it's not necessary.)
+I also need to setup routing, since I don't have IPsec policies to wrap it up for me. (Note: You can add a network address to this tunnel interface, but it's not necessary.)
 
 ```shell
 ip route add 192.168.2.0/24 dev ipip0
@@ -352,7 +352,7 @@ I emphasized *properly set up* at the end of the last line above. This is becaus
 
 - **Route-based VPN** creates a virtual network interface (usually either TUN or TAP) and applies cryptographic transformations to traffic sent to or received from this interface. It has the advantage of integrating perfectly with existing routing policies, NAT rules, firewall (if the firewall is configured on the tunnel endpoint) and even packet capturing. As route-based VPNs use the same routing policy database (RPDB) as the main network stack, you can even run dynamic routing protocols inside, like OSPF or BGP. In fact, it is a very common modus operandi in [DN42][dn42] to connect with [WireGuard][wireguard] and run BGP inside.
 
-  Depending on the software used, it may be even easier to set up a route-based VPN (like OpenVPN), but traffic filtering needs to be done from inside. This is virtually the only disadvantage of route-based VPN.
+  Depending on the software used, it may be even easier to setup a route-based VPN (like OpenVPN), but traffic filtering needs to be done from inside. This is virtually the only disadvantage of route-based VPN.
 
 It's often a matter of choice between these options. There are more route-based VPN implementations (OpenVPN, WireGuard etc.) but enterprise support for policy-based VPN is more mature, so a decision is to be made when it comes to deployment. I personally never used policy-based VPN outside this lab because I often need complex routing policies and NAT rules that policy VPNs are bad at, but YMMV.
 

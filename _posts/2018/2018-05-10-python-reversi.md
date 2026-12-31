@@ -107,7 +107,7 @@ That's the abstract of the searching procedure. There are a few things to do bef
 - Handle the case where the game has ended already
 - Handle the case where the current player has no moves available
 
-Both cases aren't too complex to be handled with a few lines of codes. And then, there's a performance concern: Why bother searching deeper when one move is bad enough that subsequent moves can't perform any better?
+Both cases aren't too complex to be handled with a few lines of code. And then, there's a performance concern: Why bother searching deeper when one move is bad enough that subsequent moves can't perform any better?
 
 Fortunately, with the help of [the Alpha-Beta Pruning algorithm][3], this is a solvable problem, which ~~~I will describe in a later article~~~ I have written [here][4].
 

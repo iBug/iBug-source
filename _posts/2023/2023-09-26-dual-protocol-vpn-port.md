@@ -8,11 +8,11 @@ header:
   overlay_image: /image/header/sunshine-1.jpg
 ---
 
-Public Wi-Fi and some campus network typically block traffic from unauthenticated clients, but more often allow traffic targeting UDP port 53 to pass through, which is normally used for DNS queries. This feature can be exploited to bypass authentication by connecting to a VPN server that's also running on UDP 53.
+Public Wi-Fi and some campus networks typically block traffic from unauthenticated clients, but more often allow traffic targeting UDP port 53 to pass through, which is normally used for DNS queries. This feature can be exploited to bypass authentication by connecting to a VPN server that's also running on UDP 53.
 
 In previous times, OpenVPN was the general preference for personal VPN services. Since the emergence of WireGuard, however, popularity has shifted significantly for its simplicity and performance. A challenge presents itself as there's only one UDP port numbered 53, making it seemingly impossible to run both OpenVPN and WireGuard on the same port.
 
-There solution hinges itself on a little bit of insights.
+The solution hinges on a little bit of insight.
 
 ## Inspiration
 
@@ -75,7 +75,7 @@ The `u32` match is explained:
 
 - Basic syntax: `<offset> [operators...] = <range>`, where `<offset>` is relative to the IP header. For UDP over IPv4, the application payload starts from 28 (20 bytes of IPv4 and 8 bytes of UDP)
 - `25 & 0xFF = 1:4`: The 28th byte is in range `1:4`.
-- `28 & 0xFFFFFF = 0`: The 29th to 31th bytes are all zero.
+- `28 & 0xFFFFFF = 0`: The 29th to 31st bytes are all zero.
 
 For IPv6, you just need to increase the offset by 20 (IPv6 header is 40 bytes), so the rule becomes `45 & 0xFF = 1:4 && 48 & 0xFFFFFF = 0`.
 

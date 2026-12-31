@@ -152,7 +152,7 @@ With this in place, I can now add solutions for 2021 without worrying about name
 
 ## Epilogue
 
-At this point, the project has successfully deviated from a collection of solutions to small-but-interesting puzzles, and has become more like a general-purpose tool for this kind of events. Nevertheless, it's a fun journey as a software engineering practice, in addition to solving the puzzles themselves.
+At this point, the project has successfully deviated from a collection of solutions to small-but-interesting puzzles, and has become more like a general-purpose tool for this kind of event. Nevertheless, it's a fun journey as a software engineering practice, in addition to solving the puzzles themselves.
 
 Looking at these paths I've taken, it is manifest that the initial decisions in the right direction are highly contributory in easing the development process, particularly when I'm coming back later to add a new global feature. This experience once again emphasizes the importance and advantages of having a clear idea of the project before starting to write code, as well as keeping the code in an extensible and maintainable fashion.
 

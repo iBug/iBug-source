@@ -60,7 +60,7 @@ So, how can this trouble be overcome, with the help of a new LUN?
 
 ------
 
-Digging into this level of details, Google is unable to help, so I had to resort to man pages, if I did not have to check the source codes.
+Digging into this level of detail, Google is unable to help, so I had to resort to man pages, if I did not have to check the source code.
 
 Looking at `pvchange(8)`, the only modifiable property of an existing PV is `metadataignore`. It instructs LVM to ignore the MDA for a PV.
 

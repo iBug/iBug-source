@@ -9,7 +9,7 @@ There's a less-known feature of Jekyll that populates `related_posts` correctly 
 
 ## LSI
 
-Back in October 2019 I gave this feature a try, but the first obstacle was that there weren't any documentations around it. I had to struggle through random Google results to find the solution.
+Back in October 2019 I gave this feature a try, but the first obstacle was that there wasn't any documentation around it. I had to struggle through random Google results to find the solution.
 
 Fortunately, it wasn't hidden or scattered around so terribly. Jekyll has an official plugin [classifier-reborn][1] to enable [LSI (latent semantic indexing)][2], so one can simply install the gem and get Jekyll's LSI feature running. The recommended way has always been adding requirements to your `Gemfile`, like this:
 

@@ -69,7 +69,7 @@ jobs:
 
 Unlike Travis CI, all GitHub Actions builds run in an identical environment, while specific languages and software are loaded at runtime. This workflow contains 5 steps, with each step being:
 
-1. **Clone and checkout the repository.** Contrary to Travis CI, GitHub Actions does not clone the repository automatically, as GitHub Actions is intended for more general purposes than only running Continuous Integrations.
+1. **Clone and checkout the repository.** Contrary to Travis CI, GitHub Actions does not clone the repository automatically, as GitHub Actions is intended for more general purposes than only running Continuous Integration.
 2. **Setup Ruby development environment.** This one is obvious, since Jekyll is written in Ruby.
 3. **Setup cache.** For the same reason as with Travis CI: Caching installed gems speeds up *subsequent* builds.
 4. **Install dependencies.** Self-explanatory.

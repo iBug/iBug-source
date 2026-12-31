@@ -198,7 +198,7 @@ layout: true
 
 - Xilinx Vivado
   - Multiple GBs of *slow* downloading
-  - Hard to set up and maintain
+  - Hard to setup and maintain
 - Other software (MATLAB, Wolfram Mathematica etc.)
   - Same size & complexity issues
 
